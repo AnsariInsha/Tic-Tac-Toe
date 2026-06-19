@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="head">
+        <h1 class="tic"><span class="blue"> X ------</span> Tic Tac Toe <span class="purple">------ O</span></h1>
+        
+    </div>
+    <div class="bar">
+        <div class="bar-btn">
+            <b id="bar1">X</b>
+            <p id="bar2">'s</p>
+            <b id="bar3">TURN</b>
+        </div>
+        
+        <p id="bar4">You are X</p>
+    </div>
+
+    <div class="container">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+
+    </div>
+    <div class="winner">
+        <b></b>
+        <br>
+    </div>
+    <div class="note">
+        <div class="cell" id="undoBtn">
+            <i class="fa-solid fa-delete-left"><b class="new"> UNDO</b></i>
+           
+        </div>
+        <div class="cell" id="resetBtn">
+            <i class="fa-solid fa-rotate-left"><b class="new"> RESET</b></i>
+        
+        </div>
+        <div class="cell" id="newGameBtn">
+            <i class="fa-regular fa-square-plus"><b class="new"> NEW  GAME</b></i>
+
+            </div> 
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
